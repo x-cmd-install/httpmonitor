@@ -29,7 +29,7 @@ Total: **607** lines of code across **8** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.4.1` (2025-12-29)
-- **Last commit**: 2026-10-13
+- **Last commit**: 2026-11-28
 - **Assets in release**: 6
 
 ## Popularity
@@ -38,18 +38,18 @@ Total: **607** lines of code across **8** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 36 · **Open PRs**: 1 · **Closed issues**: 1 · **Open issues**: 0 · **Commits**: 50
+- **Releases**: 7 · **Merged PRs**: 37 · **Open PRs**: 0 · **Closed issues**: 1 · **Open issues**: 0 · **Commits**: 51
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 0 | 1 | 1 | 0 | 0 | 2 |
-| 90d | 2026-08-30 | 0 | 1 | 1 | 0 | 0 | 2 |
-| last180d | 2026-06-01 | 0 | 6 | 1 | 0 | 0 | 8 |
-| 360d | 2025-12-03 | 1 | 10 | 1 | 0 | 0 | 19 |
-| last720d | 2024-12-08 | 4 | 29 | 1 | 1 | 0 | 42 |
+| 30d | 2026-10-30 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-09-30 | 0 | 2 | 0 | 0 | 0 | 3 |
+| 90d | 2026-08-31 | 0 | 2 | 0 | 0 | 0 | 3 |
+| last180d | 2026-06-02 | 0 | 7 | 0 | 0 | 0 | 9 |
+| 360d | 2025-12-04 | 1 | 11 | 0 | 0 | 0 | 20 |
+| last720d | 2024-12-09 | 4 | 30 | 0 | 1 | 0 | 43 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for httpmonitor lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:11:20Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:44:11Z._
